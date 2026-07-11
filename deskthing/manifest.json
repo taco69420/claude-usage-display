@@ -1,0 +1,22 @@
+{
+  "label": "claude-usage-display",
+  "tags": [
+    "utilityOnly"
+  ],
+  "requires": [],
+  "version": "0.0.1",
+  "requiredVersions": {
+    "server": ">=0.11.13",
+    "client": ">=0.11.2"
+  },
+  "description": "None",
+  "author": "Unknown",
+  "platforms": [
+    "windows"
+  ],
+  "repository": "",
+  "homepage": "",
+  "updateUrl": "",
+  "id": "claude-usage-display",
+  "template": "full"
+}

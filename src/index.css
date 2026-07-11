@@ -1,0 +1,29 @@
+button {
+  background: transparent;
+  background-color: transparent;
+
+  border: none;
+}
+
+button:focus {
+  outline: none;
+  border: none;
+}
+
+button:active {
+  outline: none;
+  border: none;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background-color: #0a0a0a; /* neutral-950, avoids white flash on load */
+  overflow: hidden;
+}
